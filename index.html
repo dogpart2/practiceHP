@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>慈善團體補助查詢系統</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤝 慈善團體補助查詢系統</h1>
+            <p class="subtitle">快速查找適合您的慈善補助方案</p>
+        </header>
+
+        <div class="search-section">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="搜尋補助名稱、關鍵字...">
+                <button id="searchBtn">🔍 搜尋</button>
+            </div>
+
+            <div class="filters">
+                <div class="filter-group">
+                    <label for="categoryFilter">補助類別：</label>
+                    <select id="categoryFilter">
+                        <option value="">全部類別</option>
+                        <option value="教育">教育</option>
+                        <option value="醫療">醫療</option>
+                        <option value="生活">生活扶助</option>
+                        <option value="急難">急難救助</option>
+                        <option value="老人">老人福利</option>
+                        <option value="兒童">兒童福利</option>
+                        <option value="身障">身心障礙</option>
+                    </select>
+                </div>
+
+                <div class="filter-group">
+                    <label for="areaFilter">適用地區：</label>
+                    <select id="areaFilter">
+                        <option value="">全部地區</option>
+                        <option value="全國">全國</option>
+                        <option value="北部">北部</option>
+                        <option value="中部">中部</option>
+                        <option value="南部">南部</option>
+                        <option value="東部">東部</option>
+                    </select>
+                </div>
+
+                <button id="resetBtn">重置篩選</button>
+            </div>
+        </div>
+
+        <div class="results-info">
+            <span id="resultCount">載入中...</span>
+        </div>
+
+        <div id="results" class="results-grid">
+            <!-- 搜尋結果將顯示在這裡 -->
+        </div>
+
+        <div id="noResults" class="no-results" style="display: none;">
+            <p>😔 找不到符合條件的補助方案</p>
+            <p>請嘗試調整搜尋條件或篩選器</p>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 慈善補助查詢系統 | 資料僅供參考，詳細申請資格請洽各慈善團體</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
